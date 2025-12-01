@@ -1,0 +1,90 @@
+/* ------------------------------
+   FUNDO E CONFIGURAÇÕES
+--------------------------------*/
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(to bottom right, #0a1a2f, #12284a, #1e3c6d);
+    color: #ffffff;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ------------------------------
+   TÍTULOS
+--------------------------------*/
+.hotel-title {
+    font-family: "Playfair Display", serif;
+    color: #ffd86b; /* MAIS CLARO E MAIS DOURADO */
+    font-size: 45px;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 0 0 14px rgba(0,0,0,0.6);
+}
+
+/* SUBTÍTULO (ex: painel de quartos) */
+.hotel-subtitle,
+h1.hotel-title, 
+h1 {
+    color: #ffeb9d !important; /* Cor super visível */
+    text-shadow: 0 0 12px rgba(0,0,0,0.8);
+}
+
+/* ------------------------------
+   BOTÃO DESTACADO DE SALVAR
+--------------------------------*/
+.hotel-btn {
+    background: linear-gradient(135deg, #ffcf40, #d4af37, #b99327);
+    color: #000;
+    font-weight: 800;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #fff7d1;
+    font-size: 18px;
+    letter-spacing: 0.8px;
+    box-shadow: 0px 0px 15px rgba(255, 214, 80, 0.7);
+    transition: 0.25s ease-in-out;
+}
+
+.hotel-btn:hover {
+    background: linear-gradient(135deg, #ffe58a, #e4c158, #c39b21);
+    transform: scale(1.06);
+    box-shadow: 0px 0px 20px rgba(255, 235, 150, 0.85);
+}
+
+/* ------------------------------
+   INPUTS
+--------------------------------*/
+.hotel-input:focus {
+    border-color: #ffda6c;
+    box-shadow: 0 0 10px rgba(255, 220, 120, 0.9);
+}
+
+/* ------------------------------
+   PAINEL DE QUARTOS
+--------------------------------*/
+.room-card {
+    padding: 25px;
+    color: #fff;
+    text-align: center;
+    border-radius: 15px;
+    font-weight: 700;
+    border: 2px solid rgba(255,255,255,0.25);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: scale(1.05);
+}
+
+/* Cores mais fortes para melhorar leitura */
+.room-free {
+    background: linear-gradient(to bottom, #4cd964, #28a745);
+}
+
+.room-occupied {
+    background: linear-gradient(to bottom, #ff5b4f, #c0392b);
+}
+
+.room-card small {
+    opacity: 0.95;
+}
